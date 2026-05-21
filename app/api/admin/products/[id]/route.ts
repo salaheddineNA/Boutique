@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { getToken } from 'next-auth/jwt'
 
+export const dynamic = 'force-dynamic'
+
 async function verifyAdmin(request: NextRequest) {
   const token = await getToken({ 
     req: request, 

@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { getToken } from 'next-auth/jwt'
 
+export const dynamic = 'force-dynamic'
+
 // GET - Fetch all users
 export async function GET(request: NextRequest) {
   try {
